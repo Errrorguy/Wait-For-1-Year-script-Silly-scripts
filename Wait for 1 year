@@ -1,0 +1,235 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local ImageLabel = Instance.new("ImageLabel")
+local Topbar = Instance.new("Frame")
+local Closebutton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+local Infyield = Instance.new("TextButton")
+local UICorner_2 = Instance.new("UICorner")
+local TextLabel = Instance.new("TextLabel")
+local Impossbleobby = Instance.new("TextButton")
+local UICorner_3 = Instance.new("UICorner")
+local TextLabel_2 = Instance.new("TextLabel")
+local DiscordLink = Instance.new("ImageButton")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.ResetOnSpawn = false
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.139941692, 0, 0.0992018208, 0)
+Frame.Size = UDim2.new(0, 684, 0, 419)
+
+ImageLabel.Parent = Frame
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(-0.00146198831, 0, -0.00238663494, 0)
+ImageLabel.Size = UDim2.new(0, 684, 0, 419)
+ImageLabel.Image = "rbxassetid://15771263443"
+
+Topbar.Name = "Topbar"
+Topbar.Parent = Frame
+Topbar.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Topbar.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Topbar.BorderSizePixel = 0
+Topbar.Position = UDim2.new(-0.000409221102, 0, -0.00103683292, 0)
+Topbar.Size = UDim2.new(0, 684, 0, 44)
+
+Closebutton.Name = "Close button"
+Closebutton.Parent = Frame
+Closebutton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Closebutton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Closebutton.BorderSizePixel = 0
+Closebutton.Position = UDim2.new(0.934210539, 0, 0, 0)
+Closebutton.Size = UDim2.new(0, 45, 0, 42)
+Closebutton.Image = "rbxassetid://5198838744"
+
+UICorner.Parent = Closebutton
+
+Infyield.Name = "Inf yield"
+Infyield.Parent = Frame
+Infyield.BackgroundColor3 = Color3.fromRGB(170, 170, 170)
+Infyield.BackgroundTransparency = 0.500
+Infyield.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Infyield.BorderSizePixel = 0
+Infyield.Position = UDim2.new(0.0204678364, 0, 0.384248197, 0)
+Infyield.Size = UDim2.new(0, 220, 0, 50)
+Infyield.Font = Enum.Font.LuckiestGuy
+Infyield.Text = "Load inf yield"
+Infyield.TextColor3 = Color3.fromRGB(255, 0, 0)
+Infyield.TextScaled = true
+Infyield.TextSize = 14.000
+Infyield.TextWrapped = true
+
+UICorner_2.CornerRadius = UDim.new(0, 9)
+UICorner_2.Parent = Infyield
+
+TextLabel.Parent = Frame
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Size = UDim2.new(0, 639, 0, 42)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "Wait a year nahh wait 1 hour haha okay ima stfu"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+Impossbleobby.Name = "Impossble obby"
+Impossbleobby.Parent = Frame
+Impossbleobby.BackgroundColor3 = Color3.fromRGB(170, 170, 170)
+Impossbleobby.BackgroundTransparency = 0.500
+Impossbleobby.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Impossbleobby.BorderSizePixel = 0
+Impossbleobby.Position = UDim2.new(0.0204678364, 0, 0.178997606, 0)
+Impossbleobby.Size = UDim2.new(0, 220, 0, 50)
+Impossbleobby.Font = Enum.Font.LuckiestGuy
+Impossbleobby.Text = "Impossible obby: off"
+Impossbleobby.TextColor3 = Color3.fromRGB(0, 0, 0)
+Impossbleobby.TextScaled = true
+Impossbleobby.TextSize = 14.000
+Impossbleobby.TextWrapped = true
+
+UICorner_3.CornerRadius = UDim.new(0, 9)
+UICorner_3.Parent = Impossbleobby
+
+TextLabel_2.Parent = Frame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.51608187, 0, 0.663484514, 0)
+TextLabel_2.Size = UDim2.new(0, 330, 0, 140)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "This script can ban you if an admin see you so not my problem if you get banned but fuck the admins"
+TextLabel_2.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextLabel_2.TextScaled = true
+TextLabel_2.TextSize = 14.000
+TextLabel_2.TextWrapped = true
+
+DiscordLink.Name = "Discord Link"
+DiscordLink.Parent = Frame
+DiscordLink.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+DiscordLink.BorderColor3 = Color3.fromRGB(0, 0, 0)
+DiscordLink.BorderSizePixel = 0
+DiscordLink.Position = UDim2.new(0.0204678364, 0, 0.68496418, 0)
+DiscordLink.Size = UDim2.new(0, 100, 0, 100)
+DiscordLink.Image = "rbxassetid://16584754883"
+
+-- Scripts:
+
+local function OIOLFW_fake_script() -- Topbar.LocalScript 
+	local script = Instance.new('LocalScript', Topbar)
+
+	local UIS = game:GetService("UserInputService")
+	
+	local topBar = script.Parent
+	local frame = topBar.Parent
+	
+	local dragging = false
+	local dragStart
+	local startPos
+	
+	topBar.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = frame.Position
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	UIS.InputChanged:Connect(function(input)
+		if dragging and input.UserInputType == Enum.UserInputType.MouseMovement then
+			local delta = input.Position - dragStart
+	
+			frame.Position = UDim2.new(
+				startPos.X.Scale,
+				startPos.X.Offset + delta.X,
+				startPos.Y.Scale,
+				startPos.Y.Offset + delta.Y
+			)
+		end
+	end)
+end
+coroutine.wrap(OIOLFW_fake_script)()
+local function XWJECZZ_fake_script() -- Closebutton.LocalScript 
+	local script = Instance.new('LocalScript', Closebutton)
+
+	local button = script.Parent
+	local gui = button:FindFirstAncestorWhichIsA("ScreenGui")
+	
+	button.MouseButton1Click:Connect(function()
+		if gui then
+			gui:Destroy()
+		end
+	end)
+end
+coroutine.wrap(XWJECZZ_fake_script)()
+local function BASIJJM_fake_script() -- Infyield.LocalScript 
+	local script = Instance.new('LocalScript', Infyield)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
+	end)
+end
+coroutine.wrap(BASIJJM_fake_script)()
+local function CBRJM_fake_script() -- Impossbleobby.LocalScript 
+	local script = Instance.new('LocalScript', Impossbleobby)
+
+	local button = script.Parent
+	
+	local player = game.Players.LocalPlayer
+	local autoBestObby = false
+	
+	local targetPos = Vector3.new(163, 25, -627)
+	
+	button.MouseButton1Click:Connect(function()
+		autoBestObby = not autoBestObby
+	
+		-- Optional: Update button text
+		button.Text = autoBestObby and "Auto Impossible Obby: ON" or "Auto Impossible Obby: OFF"
+	
+		if autoBestObby then
+			task.spawn(function()
+				while autoBestObby do
+					local char = player.Character
+					if char and char:FindFirstChild("HumanoidRootPart") then
+						char.HumanoidRootPart.CFrame = CFrame.new(targetPos)
+					end
+					task.wait(2.9)
+				end
+			end)
+		end
+	end)
+end
+coroutine.wrap(CBRJM_fake_script)()
+local function CAYIBP_fake_script() -- DiscordLink.LocalScript 
+	local script = Instance.new('LocalScript', DiscordLink)
+
+	script.Parent.MouseButton1Click:Connect(function()
+		setclipboard("https://discord.gg/52PXU2dQC9")
+		toclipboard("https://discord.gg/52PXU2dQC9")
+	end)
+end
+coroutine.wrap(CAYIBP_fake_script)()
